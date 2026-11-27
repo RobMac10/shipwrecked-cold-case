@@ -3,7 +3,7 @@ window.CC={
   "CASE FILE": [
    "CASE FILE",
    "Location: Mount Larcombe station, Port Curtis district",
-   "Date of incident: 26 December 1855 [CHECK: contemporary reports (Empire, 28 Jan 1856) give 27 December; some accounts give 28 December]",
+   "Date of incident: 26 December 1855 (a report at the time, Empire, 28 Jan 1856, gives 27 December; some accounts give 28 December)",
    "Status: Unsolved",
    "Witnesses:",
    "  1. Joseph Bennedick (Jo). Never questioned.",
@@ -15,10 +15,10 @@ window.CC={
    "Name: Joseph Bennedick (Jo)",
    "From: Trieste",
    "Occupations: wharf porter; digger on the Victorian fields; seaman on the Reindeer; fence hand and shepherd on the runs",
-   "Arrived in Australia: [CHECK: Jo's ship and year of arrival in Australia]",
+   "Arrived in Australia: ship and year not yet known",
    "Landed at Port Curtis: Barney Point, 18 November 1855",
    "At the time of the incident: working on a run near Mount Larcombe",
-   "Known record: [CHECK: records list a Joseph Benedick as a miner at Calliope in 1888; whether this is the same man]",
+   "Known record: a Joseph Benedick is listed as a miner at Calliope in 1888 (it is not certain this is the same man)",
    "Status: Never questioned",
    "Holds: what a shepherd saw and heard on the ground."
   ],
@@ -26,17 +26,17 @@ window.CC={
    "WITNESS FILE 2",
    "Name: Walter David Taylor Powell",
    "Born: 25 March 1831, Bampton, Oxfordshire",
-   "Raised: Madras [CHECK: the 1924 profile says the family settled in Madras in 1830, a year before his birth in Bampton.]",
+   "Raised: Madras (the 1924 profile says the family settled in Madras in 1830, a year before his birth in Bampton, so the dates do not quite fit)",
    "Occupations: midshipman; gold escort; able seaman on the Reindeer; sub-lieutenant, Native Police; later First Lieutenant",
    "At the time of the incident: at the barracks, taking the reports",
-   "Known record: posted near Hornet Bank [CHECK: Powell's exact part in the Hornet Bank reprisals.]",
+   "Known record: posted near Hornet Bank (his exact part in the Hornet Bank reprisals is not known)",
    "Status: Never questioned",
    "Holds: what was written down, and what was not."
   ],
   "WITNESS FILE 3": [
    "WITNESS FILE 3",
    "Name: not recorded",
-   "From: this coast [CHECK: the Scout's own people and Country are not named in this book, because no source names them.]",
+   "From: this coast (the Scout’s own people and Country are not named in this book, because no source names them)",
    "Occupation: not recorded",
    "At the time of the incident: watching from the trees above the station",
    "Known record: none. He appears in no paper.",
@@ -85,7 +85,7 @@ window.CC={
   {
    "tag": "Entry 2.1: register, date column",
    "text": [
-    "The report reached the barracks on a later morning, and Powell entered it under the day it came in. The register had a column for the date received. It had no column for the date of the attack. He did not rule one. The papers that copied the report later would have to work the day out for themselves. [CHECK: whether any surviving register or return for Mount Larcombe records the date]"
+    "The report reached the barracks on a later morning, and Powell entered it under the day it came in. The register had a column for the date received. It had no column for the date of the attack. He did not rule one. The papers that copied the report later would have to work the day out for themselves. (It is not known whether any surviving register or return for Mount Larcombe records the date.)"
    ]
   },
   {
@@ -115,13 +115,13 @@ window.CC={
   {
    "tag": "Entry 3.2: the servant’s name (withheld)",
    "text": [
-    "He knew the station servant’s own name, from the servant’s own people. It was not the word the station used. It is not written here. It is not his to give. [CHECK: the servant’s name is not known from the records; any naming should come from the traditional owners]"
+    "He knew the station servant’s own name, from the servant’s own people. It was not the word the station used. It is not written here. It is not his to give. (The servant’s name is not known from the records. Any naming should come from the traditional owners.)"
    ]
   },
   {
    "tag": "Entry 3.3: where the people went after the smoke",
    "text": [
-    "After the smoke he watched where the people went. Some went up into the ranges. Some went the other way, toward the coast. The riders found a camp near the ranges. He had seen who sat at that camp the day before. Not all of them had been anywhere near the station. No one asked him which camp was which. [CHECK: no record of who was in the camp; this is the Scout’s account only]"
+    "After the smoke he watched where the people went. Some went up into the ranges. Some went the other way, toward the coast. The riders found a camp near the ranges. He had seen who sat at that camp the day before. Not all of them had been anywhere near the station. No one asked him which camp was which. (There is no record of who was in the camp. This is the Scout’s account only.)"
    ]
   },
   {
@@ -359,13 +359,6 @@ window.CC={
     "Select Committee on Murders by the Aborigines on the Dawson River (Sydney, 1858). Digitised at AIATSIS.",
     "Select Committee on the Native Police Force (Queensland, 1861). AustLII / Queensland parliamentary papers.",
     "Contemporary Port Curtis and Moreton Bay reports on Mount Larcombe (late December 1855 – January 1856) and Hornet Bank (from 11 November 1857), via Trove."
-   ],
-   "t": []
-  },
-  "Teacher note": {
-   "h": "Teacher note",
-   "p": [
-    "Aim: prove bias by omission, not stage a second novel. Students should leave able to say: the paper counted five on the station and did not count the camp; “dispersed in the usual manner” is a closed phrase; truth-telling would require the weeks before Christmas, the fence, and the people who already drank at that water. Adult in the room for Hornet Bank links. No invented Aboriginal testimony."
    ],
    "t": []
   }

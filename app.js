@@ -55,7 +55,7 @@ function buildPrint(){const g=k=>esc(st[k]||'—');let h='<h1>CASE FILE: FINDING
  h+='<h4>Verdict</h4><p>'+g('s5_v').replace(/\n/g,'<br>')+'</p><p>How sure: '+g('s5_sure')+'</p>';
  document.getElementById('print').innerHTML=h;}
 window.addEventListener('beforeprint',buildPrint);
-const RD=S['Real documents to compare'].p,TN=S['Teacher note'].p;
-document.getElementById('foot').innerHTML='<p><strong>Your answers are saved only in this browser. Nothing is sent anywhere.</strong> <button class="btn" id="clear">Clear my answers</button></p><h3>Real documents to compare</h3>'+P(RD)+'<h3>Teacher note</h3>'+P(TN)+'<p><a href="https://robmac10.github.io/shipwrecked-situations-vacant/">Situations Vacant: the characters’ jobs</a> · <a href="https://robmac10.github.io/shipwrecked-on-ancient-ground-reader/">Read the novel</a></p>';
+const RD=S['Real documents to compare'].p;
+document.getElementById('foot').innerHTML='<p><strong>Your answers are saved only in this browser. Nothing is sent anywhere.</strong> <button class="btn" id="clear">Clear my answers</button></p><h3>Real documents to compare</h3>'+P(RD)+'<p><a href="https://robmac10.github.io/shipwrecked-situations-vacant/">Situations Vacant: the characters’ jobs</a> · <a href="https://robmac10.github.io/shipwrecked-on-ancient-ground-reader/">Read the novel</a></p>';
 go(location.hash.slice(1)||'file',false);
 })();
